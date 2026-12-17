@@ -306,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/kit29-25bad039/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kit29-25bad039/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0856-score-of-parentheses](https://github.com/kit29-25bad039/Leetcode/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/kit29-25bad039/Leetcode/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/kit29-25bad039/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/kit29-25bad039/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/kit29-25bad039/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -419,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kit29-25bad039/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0901-online-stock-span](https://github.com/kit29-25bad039/Leetcode/tree/master/0901-online-stock-span) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -427,4 +429,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/kit29-25bad039/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/kit29-25bad039/Leetcode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/kit29-25bad039/Leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
